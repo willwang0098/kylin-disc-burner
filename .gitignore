@@ -1,0 +1,9 @@
+.DS_Store
+._*
+build/
+dist/
+*.iso
+*.zip
+.build/
+.swiftpm/
+*.xcuserstate
